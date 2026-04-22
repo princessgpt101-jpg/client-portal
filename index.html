@@ -17,10 +17,18 @@
         <div class="logo-mark">G</div>
         <span class="logo-name">Greaton Agency</span>
       </div>
-      <nav class="header-nav">
-        <a href="#board">My Board</a>
-        <a href="#request">Submit Request</a>
+      <nav class="header-nav" id="headerNav">
+        <a href="#board" class="nav-link">My Board</a>
+        <a href="#request" class="nav-link">Submit Request</a>
       </nav>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#board" class="mobile-link">📋 My Board</a>
+      <a href="#request" class="mobile-link">✉️ Submit Request</a>
     </div>
   </header>
 
@@ -80,21 +88,28 @@
         <p>All your deliverables, timelines, and status updates in one view.</p>
       </div>
 
-      <div class="board-wrapper" id="boardWrapper">
-        <!-- Paste your monday.com embed URL below in config.js, or replace the src here -->
-        <div class="board-placeholder" id="boardPlaceholder">
-          <div class="placeholder-icon">📊</div>
-          <h3>Your monday.com Board</h3>
-          <p>To embed your board, open <strong>config.js</strong> and set <code>MONDAY_EMBED_URL</code> to your board's embed link.</p>
-          <a href="https://support.monday.com/hc/en-us/articles/360000405229" target="_blank" rel="noopener" class="btn btn-outline btn-sm">How to get embed link ↗</a>
+      <!-- Mobile tip -->
+      <div class="board-mobile-tip" id="boardMobileTip">
+        <span>💡 Tip: rotate your phone for the best board view, or</span>
+        <a id="boardOpenLink" href="#" target="_blank" rel="noopener">open in monday.com ↗</a>
+      </div>
+
+      <div class="board-scroll-outer">
+        <div class="board-wrapper" id="boardWrapper">
+          <div class="board-placeholder" id="boardPlaceholder">
+            <div class="placeholder-icon">📊</div>
+            <h3>Your monday.com Board</h3>
+            <p>To embed your board, open <strong>config.js</strong> and set <code>MONDAY_EMBED_URL</code> to your board's embed link.</p>
+            <a href="https://support.monday.com/hc/en-us/articles/360000405229" target="_blank" rel="noopener" class="btn btn-outline btn-sm">How to get embed link ↗</a>
+          </div>
+          <iframe
+            id="mondayFrame"
+            class="monday-iframe hidden"
+            allow="fullscreen"
+            frameborder="0"
+            title="Project Board"
+          ></iframe>
         </div>
-        <iframe
-          id="mondayFrame"
-          class="monday-iframe hidden"
-          allow="fullscreen"
-          frameborder="0"
-          title="Project Board"
-        ></iframe>
       </div>
     </div>
   </section>
@@ -111,8 +126,7 @@
       <div class="form-embed-wrapper">
         <iframe
           src="https://forms.ms/4cxQEWx"
-          width="650"
-          height="500"
+          class="form-iframe"
           style="border: 0; box-shadow: 5px 5px 56px 0px rgba(0,0,0,0.25);"
           title="Content Request Form"
         ></iframe>
