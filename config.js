@@ -16,7 +16,7 @@ const PORTAL_CONFIG = {
    * Example:
    *   MONDAY_EMBED_URL: "https://view.monday.com/embed/xxxxxxxxxxxxxxx?r=use1"
    */
-  MONDAY_EMBED_URL: "",
+  MONDAY_EMBED_URL: "https://view.monday.com/embed/18408892194-2d89f2d3af0e8227d795d750c088048b?r=use1",
 
   /**
    * AGENCY BRANDING
