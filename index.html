@@ -108,107 +108,14 @@
         <p>Need something new? Fill out the form below and our team will get on it.</p>
       </div>
 
-      <div class="form-card">
-        <form id="requestForm" novalidate>
-
-          <!-- Row 1 -->
-          <div class="form-row">
-            <div class="form-group">
-              <label for="clientName">Your Name <span class="required">*</span></label>
-              <input type="text" id="clientName" name="clientName" placeholder="Jane Smith" required />
-              <span class="field-error" id="clientNameError"></span>
-            </div>
-            <div class="form-group">
-              <label for="clientEmail">Email Address <span class="required">*</span></label>
-              <input type="email" id="clientEmail" name="clientEmail" placeholder="jane@company.com" required />
-              <span class="field-error" id="clientEmailError"></span>
-            </div>
-          </div>
-
-          <!-- Row 2 -->
-          <div class="form-row">
-            <div class="form-group">
-              <label for="company">Company / Brand <span class="required">*</span></label>
-              <input type="text" id="company" name="company" placeholder="Acme Inc." required />
-              <span class="field-error" id="companyError"></span>
-            </div>
-            <div class="form-group">
-              <label for="requestType">Request Type <span class="required">*</span></label>
-              <select id="requestType" name="requestType" required>
-                <option value="" disabled selected>Select a type…</option>
-                <option value="content">Content Creation</option>
-                <option value="social">Social Media</option>
-                <option value="seo">SEO / Blog</option>
-                <option value="ads">Paid Ads</option>
-                <option value="video">Video / YouTube</option>
-                <option value="design">Design Assets</option>
-                <option value="email">Email Campaign</option>
-                <option value="other">Other</option>
-              </select>
-              <span class="field-error" id="requestTypeError"></span>
-            </div>
-          </div>
-
-          <!-- Row 3 -->
-          <div class="form-row single">
-            <div class="form-group">
-              <label for="priority">Priority</label>
-              <div class="priority-pills" id="priorityPills">
-                <button type="button" class="pill" data-value="low">🟢 Low</button>
-                <button type="button" class="pill active" data-value="normal">🟡 Normal</button>
-                <button type="button" class="pill" data-value="high">🔴 High</button>
-              </div>
-              <input type="hidden" id="priority" name="priority" value="normal" />
-            </div>
-          </div>
-
-          <!-- Row 4 -->
-          <div class="form-row single">
-            <div class="form-group">
-              <label for="subject">Subject / Title <span class="required">*</span></label>
-              <input type="text" id="subject" name="subject" placeholder="e.g. June Social Media Posts" required />
-              <span class="field-error" id="subjectError"></span>
-            </div>
-          </div>
-
-          <!-- Row 5 -->
-          <div class="form-row single">
-            <div class="form-group">
-              <label for="description">Details <span class="required">*</span></label>
-              <textarea id="description" name="description" rows="5" placeholder="Describe what you need — the more detail, the better!" required></textarea>
-              <span class="field-error" id="descriptionError"></span>
-            </div>
-          </div>
-
-          <!-- Row 6 -->
-          <div class="form-row">
-            <div class="form-group">
-              <label for="dueDate">Requested Deadline</label>
-              <input type="date" id="dueDate" name="dueDate" />
-            </div>
-            <div class="form-group">
-              <label for="attachmentNote">Reference / Link (optional)</label>
-              <input type="url" id="attachmentNote" name="attachmentNote" placeholder="https://example.com/brief" />
-            </div>
-          </div>
-
-          <div class="form-footer">
-            <button type="submit" class="btn btn-primary btn-lg" id="submitBtn">
-              <span class="btn-text">Send Request</span>
-              <span class="btn-spinner hidden" id="btnSpinner">⏳</span>
-            </button>
-            <p class="form-note">Our team typically responds within 1 business day.</p>
-          </div>
-
-        </form>
-
-        <!-- Success state -->
-        <div class="success-state hidden" id="successState">
-          <div class="success-icon">🎉</div>
-          <h3>Request Submitted!</h3>
-          <p>We've received your request and will be in touch shortly. Keep an eye on your board for status updates.</p>
-          <button class="btn btn-outline" id="resetFormBtn">Submit Another Request</button>
-        </div>
+      <div class="form-embed-wrapper">
+        <iframe
+          src="https://forms.ms/4cxQEWx"
+          width="650"
+          height="500"
+          style="border: 0; box-shadow: 5px 5px 56px 0px rgba(0,0,0,0.25);"
+          title="Content Request Form"
+        ></iframe>
       </div>
 
     </div>

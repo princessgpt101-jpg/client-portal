@@ -26,20 +26,4 @@ const PORTAL_CONFIG = {
   AGENCY_NAME: "Greaton Agency",
   AGENCY_INITIAL: "G",   // Single letter for the logo mark
 
-  /**
-   * FORM SUBMISSION
-   * ───────────────
-   * Where should form submissions go?
-   *
-   * Options:
-   *  - Leave FORM_WEBHOOK_URL empty → submissions are logged to the browser console
-   *    (great for testing; hook up a real endpoint when ready)
-   *  - Set a Zapier / Make / n8n webhook URL to route submissions to monday.com,
-   *    email, Slack, etc.
-   *
-   * Example:
-   *   FORM_WEBHOOK_URL: "https://hooks.zapier.com/hooks/catch/xxxxxxx/yyyyyyy/"
-   */
-  FORM_WEBHOOK_URL: "",
-
 };
