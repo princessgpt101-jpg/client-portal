@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Client Portal — Your Digital Marketing Agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ── HEADER ── -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">
+        <div class="logo-mark">G</div>
+        <span class="logo-name">Greaton Agency</span>
+      </div>
+      <nav class="header-nav">
+        <a href="#board">My Board</a>
+        <a href="#request">Submit Request</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ── HERO ── -->
+  <section class="hero">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="container hero-content">
+      <span class="hero-badge">Welcome to your portal</span>
+      <h1>Hi there! Let's build<br /><span class="gradient-text">something great</span> together.</h1>
+      <p class="hero-sub">Track your campaigns, review deliverables, and submit new requests — all in one place.</p>
+      <div class="hero-actions">
+        <a href="#board" class="btn btn-primary">View My Board</a>
+        <a href="#request" class="btn btn-outline">Submit a Request</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── STATS BAR ── -->
+  <section class="stats-bar">
+    <div class="container stats-inner">
+      <div class="stat-item">
+        <span class="stat-icon">📋</span>
+        <div>
+          <strong>Real-Time Updates</strong>
+          <span>Your board stays live</span>
+        </div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-icon">⚡</span>
+        <div>
+          <strong>Fast Turnaround</strong>
+          <span>Requests handled quickly</span>
+        </div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-icon">🎯</span>
+        <div>
+          <strong>Results Driven</strong>
+          <span>Marketing that converts</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── MONDAY.COM BOARD ── -->
+  <section id="board" class="section board-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Live Board</span>
+        <h2>Your Project Board</h2>
+        <p>All your deliverables, timelines, and status updates in one view.</p>
+      </div>
+
+      <div class="board-wrapper" id="boardWrapper">
+        <!-- Paste your monday.com embed URL below in config.js, or replace the src here -->
+        <div class="board-placeholder" id="boardPlaceholder">
+          <div class="placeholder-icon">📊</div>
+          <h3>Your monday.com Board</h3>
+          <p>To embed your board, open <strong>config.js</strong> and set <code>MONDAY_EMBED_URL</code> to your board's embed link.</p>
+          <a href="https://support.monday.com/hc/en-us/articles/360000405229" target="_blank" rel="noopener" class="btn btn-outline btn-sm">How to get embed link ↗</a>
+        </div>
+        <iframe
+          id="mondayFrame"
+          class="monday-iframe hidden"
+          allow="fullscreen"
+          frameborder="0"
+          title="Project Board"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── REQUEST FORM ── -->
+  <section id="request" class="section request-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">New Request</span>
+        <h2>Submit a Request</h2>
+        <p>Need something new? Fill out the form below and our team will get on it.</p>
+      </div>
+
+      <div class="form-card">
+        <form id="requestForm" novalidate>
+
+          <!-- Row 1 -->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="clientName">Your Name <span class="required">*</span></label>
+              <input type="text" id="clientName" name="clientName" placeholder="Jane Smith" required />
+              <span class="field-error" id="clientNameError"></span>
+            </div>
+            <div class="form-group">
+              <label for="clientEmail">Email Address <span class="required">*</span></label>
+              <input type="email" id="clientEmail" name="clientEmail" placeholder="jane@company.com" required />
+              <span class="field-error" id="clientEmailError"></span>
+            </div>
+          </div>
+
+          <!-- Row 2 -->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="company">Company / Brand <span class="required">*</span></label>
+              <input type="text" id="company" name="company" placeholder="Acme Inc." required />
+              <span class="field-error" id="companyError"></span>
+            </div>
+            <div class="form-group">
+              <label for="requestType">Request Type <span class="required">*</span></label>
+              <select id="requestType" name="requestType" required>
+                <option value="" disabled selected>Select a type…</option>
+                <option value="content">Content Creation</option>
+                <option value="social">Social Media</option>
+                <option value="seo">SEO / Blog</option>
+                <option value="ads">Paid Ads</option>
+                <option value="video">Video / YouTube</option>
+                <option value="design">Design Assets</option>
+                <option value="email">Email Campaign</option>
+                <option value="other">Other</option>
+              </select>
+              <span class="field-error" id="requestTypeError"></span>
+            </div>
+          </div>
+
+          <!-- Row 3 -->
+          <div class="form-row single">
+            <div class="form-group">
+              <label for="priority">Priority</label>
+              <div class="priority-pills" id="priorityPills">
+                <button type="button" class="pill" data-value="low">🟢 Low</button>
+                <button type="button" class="pill active" data-value="normal">🟡 Normal</button>
+                <button type="button" class="pill" data-value="high">🔴 High</button>
+              </div>
+              <input type="hidden" id="priority" name="priority" value="normal" />
+            </div>
+          </div>
+
+          <!-- Row 4 -->
+          <div class="form-row single">
+            <div class="form-group">
+              <label for="subject">Subject / Title <span class="required">*</span></label>
+              <input type="text" id="subject" name="subject" placeholder="e.g. June Social Media Posts" required />
+              <span class="field-error" id="subjectError"></span>
+            </div>
+          </div>
+
+          <!-- Row 5 -->
+          <div class="form-row single">
+            <div class="form-group">
+              <label for="description">Details <span class="required">*</span></label>
+              <textarea id="description" name="description" rows="5" placeholder="Describe what you need — the more detail, the better!" required></textarea>
+              <span class="field-error" id="descriptionError"></span>
+            </div>
+          </div>
+
+          <!-- Row 6 -->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="dueDate">Requested Deadline</label>
+              <input type="date" id="dueDate" name="dueDate" />
+            </div>
+            <div class="form-group">
+              <label for="attachmentNote">Reference / Link (optional)</label>
+              <input type="url" id="attachmentNote" name="attachmentNote" placeholder="https://example.com/brief" />
+            </div>
+          </div>
+
+          <div class="form-footer">
+            <button type="submit" class="btn btn-primary btn-lg" id="submitBtn">
+              <span class="btn-text">Send Request</span>
+              <span class="btn-spinner hidden" id="btnSpinner">⏳</span>
+            </button>
+            <p class="form-note">Our team typically responds within 1 business day.</p>
+          </div>
+
+        </form>
+
+        <!-- Success state -->
+        <div class="success-state hidden" id="successState">
+          <div class="success-icon">🎉</div>
+          <h3>Request Submitted!</h3>
+          <p>We've received your request and will be in touch shortly. Keep an eye on your board for status updates.</p>
+          <button class="btn btn-outline" id="resetFormBtn">Submit Another Request</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <div class="logo-mark logo-mark-sm">G</div>
+        <span>Greaton Agency</span>
+      </div>
+      <p class="footer-tagline">Your growth, our mission.</p>
+      <p class="footer-copy">© 2025 Greaton Agency. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
